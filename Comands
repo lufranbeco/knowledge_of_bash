@@ -1,0 +1,22 @@
+ls -> list features
+	ls -a 	-> list all
+	ls -l 	-> list long format
+	ls -la 	-> list all in long format
+	
+cd -> Change directory to home or ~
+	cd ~ 		    -> Change directory to home or ~
+	cd directory_name   -> Moves into a folder located inside your current directory
+	cd .. 		    -> Moves up one level (to the parent directory)
+	cd / 		    -> Jumps directly to the system root directory
+mkdir -> Make directory
+	mkdir folder_name 	   -> Creates a single folder in your current location
+	mkdir folder1 folder2 	   -> Creates multiple folders at the same time on the same space
+	mkdir -p path/to/my/folder -> Creates an entire nested folder structure all at once (the -p or parent flag automatically creates any missing parent directories)
+
+cat -> concatenate
+	cat file.txt				 -> Displays the full content of a file on your screen
+	cat file1.txt file2.txt 		 -> Concatenates (joins) and outputs the contents of both files together
+	cat file1.txt file2.txt > combined.txt   -> Merges two files and saves the result into a new file called "combined.txt"
+	cat -n file.txt				 -> Displays the file content with line numbers
+
+	
